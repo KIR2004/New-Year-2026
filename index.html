@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Welcome 2026 ✨</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(120deg, #141e30, #243b55);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .page {
+        display: none;
+        max-width: 750px;
+        padding: 20px;
+        animation: fadeIn 1.5s ease;
+    }
+
+    .page.active {
+        display: block;
+    }
+
+    h1 {
+        font-size: 3.5rem;
+        margin-bottom: 15px;
+    }
+
+    h2 {
+        font-weight: 300;
+        margin-bottom: 30px;
+        color: #ffd369;
+    }
+
+    p {
+        font-size: 1.25rem;
+        line-height: 1.9;
+        color: #f1f1f1;
+    }
+
+    button {
+        padding: 14px 35px;
+        font-size: 1.1rem;
+        border-radius: 30px;
+        border: none;
+        cursor: pointer;
+        background: #ffd369;
+        color: black;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: white;
+        transform: scale(1.05);
+    }
+
+    .from {
+        margin-top: 30px;
+        font-size: 1.1rem;
+        color: #ffd369;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+    <h1>✨ Welcome 2026 ✨</h1>
+    <h2>A new chapter is waiting to begin</h2>
+    <button onclick="nextPage()">Click Here🌟</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <h1>Happy New Year 2026 🎉</h1>
+    <p>
+        As we step into 2026, I hope this year brings you calmness in your heart,
+        clarity in your thoughts, and success in every path you choose.
+        May your efforts turn into achievements and your dreams take meaningful shape.
+        <br><br>
+        Wishing you a year filled with happiness, growth, and beautiful moments ahead.
+        Believe in yourself — the best is yet to come ✨
+    </p>
+    <div class="from">
+        With warm wishes ❤️ <br>
+        – From <strong>Kiran</strong>
+    </div>
+</div>
+
+<script>
+    function nextPage() {
+        document.getElementById("page1").classList.remove("active");
+        document.getElementById("page2").classList.add("active");
+    }
+</script>
+
+</body>
+</html>
